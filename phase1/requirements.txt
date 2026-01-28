@@ -1,0 +1,13 @@
+# Banking Transfer System - Phase 1 Requirements
+# Python 3.8 or higher required
+
+# RPC Framework
+Pyro5==5.14
+
+# Standard library modules (included with Python)
+# - datetime
+# - hashlib
+# - uuid
+# - dataclasses
+# - enum
+# - typing

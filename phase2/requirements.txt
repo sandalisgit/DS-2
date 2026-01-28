@@ -1,0 +1,17 @@
+# Banking Transfer System - Phase 2 Requirements
+# Python 3.8 or higher required
+
+# RPC Framework
+Pyro5==5.14
+
+# Database (SQLite is built into Python)
+# No additional database dependencies needed
+
+# Standard library modules (included with Python)
+# - sqlite3
+# - datetime
+# - hashlib
+# - uuid
+# - dataclasses
+# - enum
+# - typing
